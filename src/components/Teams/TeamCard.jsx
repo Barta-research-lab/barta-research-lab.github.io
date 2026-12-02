@@ -25,6 +25,8 @@ const TeamCard = ({ member }) => {
                 <img 
                     src={image || '/assets/placeholder-profile.jpg'} 
                     alt={name}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover object-center rounded-md"
                     onError={(e) => {
                         e.target.src = '/assets/placeholder-profile.jpg';
@@ -34,7 +36,7 @@ const TeamCard = ({ member }) => {
 
             <div className="p-5 flex-grow flex flex-col">
                 <div className="mb-2">
-                    <h3 className="text-xl font-bold font-nunito text-gray-800">{name}</h3>
+                    <h4 className="text-xl font-bold font-nunito text-gray-800">{name}</h4>
                     {memberRoles.length > 0 && (
                         <div className="flex flex-wrap gap-1.5 mt-1">
                             {memberRoles.map((r, index) => (

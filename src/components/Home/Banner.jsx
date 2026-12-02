@@ -1,10 +1,11 @@
 import React, { useEffect, useState } from 'react';
 
-// To add photos: drop them in public/assets/banner-page/ and list them here.
+// To add photos: drop them in public/assets/banner-page/, run `npm run optimize-images`,
+// and list the .webp copy here with a short description (used as alt text for search engines).
 const bannerImages = [
-    '/assets/banner-page/July-30.jpg',                  // Group photo
-    '/assets/events/workshop1/workshop-2025-01.jpeg',   // Lia giving a lecture
-    '/assets/events/workshop1/workshop-2025-05.jpeg',   // Farhana receiving her certificate
+    { src: '/assets/banner-page/July-30.webp', alt: 'BARTA Research Lab team group photo' },
+    { src: '/assets/events/workshop1/workshop-2025-01.webp', alt: 'Nusrat Jahan Lia giving a lecture at the BARTA workshop on building a small language model' },
+    { src: '/assets/events/workshop1/workshop-2025-05.webp', alt: 'Kazi Farhana receiving her workshop certificate from Dr. Ahmedul Kabir and Nusrat Jahan Lia' },
 ];
 
 const AUTOPLAY_MS = 5000;
@@ -31,9 +32,11 @@ const Banner = () => {
             >
                 {bannerImages.map((image, index) => (
                     <img
-                        key={image}
-                        src={image}
-                        alt={`Moments at BARTA ${index + 1}`}
+                        key={image.src}
+                        src={image.src}
+                        alt={image.alt}
+                        loading={index === 0 ? 'eager' : 'lazy'}
+                        decoding="async"
                         className={`absolute inset-0 w-full h-full object-contain transition-opacity duration-700 ${index === current ? 'opacity-100' : 'opacity-0'}`}
                     />
                 ))}

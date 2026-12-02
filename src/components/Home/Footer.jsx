@@ -12,7 +12,7 @@ const Footer = () => {
             This documentation is created by Members of Cefalo Bangladesh
           </p>
           <div className="h-[1px] w-[500px] bg-white mt-6"></div>
-          <img src="/logo/barta.png" alt="BARTA Logo"
+          <img src="/logo/barta.png" alt="BARTA Research Lab logo" loading="lazy"
             className="mt-8 w-30"
           />
         </div>

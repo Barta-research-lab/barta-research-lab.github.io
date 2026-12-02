@@ -13,6 +13,11 @@ import { useEffect, useRef, useState } from "react"
 
 const Home = () => {
   const canvasRef = useRef(null)
+
+  // SEO meta tags for this page live in index.html (see scripts/postbuild.mjs for other pages)
+  useEffect(() => {
+    document.title = "BARTA Research Lab | Bangla AI Research, Tools and Applications"
+  }, [])
   const [fontLoaded, setFontLoaded] = useState(false)
 
   useEffect(() => {
@@ -190,36 +195,11 @@ const Home = () => {
 
   return (
     <>
-      <title>BARTA Research Lab - Home</title>
-      <meta
-        name="description"
-        content="BARTA Research Lab develops innovative solutions at the intersection of artificial intelligence, data science, and computational systems. Our enthusiastic team specializes in Bangla Natural Language Processing, building AI tools for social inclusion and accessibility."
-      />
-      <meta name="keywords" content="artificial intelligence, data science, computational systems, Bangla NLP, language technology, social inclusion, accessibility, AI research lab" />
-
-      <link rel="canonical" href={window.location.href} />
-      <meta property="og:type" content="website" />
-      <meta property="og:title" content="BARTA Research Lab - AI, Data Science & Bangla NLP" />
-      <meta
-        property="og:description"
-        content="BARTA Research Lab focuses on AI, data science, and computational systems, with a special emphasis on Bangla Natural Language Processing and inclusive language technologies."
-      />
-      <meta property="og:url" content={window.location.href} />
-      {/* <meta property="og:image" content="https://yourdomain.com/path-to-image.jpg" /> */}
-      <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="BARTA Research Lab - AI, Data Science & Bangla NLP" />
-      <meta
-        name="twitter:description"
-        content="Innovative research at the intersection of AI, data science, and Bangla NLP. BARTA Lab builds language technologies for social inclusion and accessibility."
-      />
-      {/* <meta name="twitter:image" content="https://yourdomain.com/path-to-image.jpg" /> */}
-
       <div className="px-2 md:px-0 bg-cream-primary">
         <Navbar />
         <canvas ref={canvasRef} className="absolute inset-0 w-full h-full bg-cream-primary opacity-70" style={{ zIndex: 0 }}></canvas>
         <div className="pt-4 lg:pt-16 2xl:pt-20">
           <section id="home" className="relative z-20">
-            <h1>BARTA Research Lab</h1>
             <Header />
           </section>
           <div className="container pt-6 bg-cream-primary  2xl:pt-12 mx-auto max-w-6xl 2xl:max-w-screen-xl">

@@ -25,6 +25,8 @@ const EventCard = ({ event }) => {
                         <img 
                             src={images[currentImageIndex]} 
                             alt={`${event.title} - Image ${currentImageIndex + 1}`}
+                            loading="lazy"
+                            decoding="async"
                             className="w-full h-full object-cover"
                         />
                         {images.length > 1 && (

@@ -31,9 +31,9 @@ const Events = () => {
     return (
         <section className="bg-cream-primary">
             <div className="max-w-7xl mx-auto">
-                <h2 className="text-3xl font-bold font-nunito text-center text-gray-700 mb-10 lg:mb-16">
+                <h1 className="text-3xl font-bold font-nunito text-center text-gray-700 mb-10 lg:mb-16">
                     Events
-                </h2>
+                </h1>
 
                 {events.length > 0 ? (
                     <>

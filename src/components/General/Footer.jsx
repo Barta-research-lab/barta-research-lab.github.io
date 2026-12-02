@@ -33,7 +33,7 @@ const Footer = () => {
 
       <div className="container mx-auto px-6 py-10 flex flex-col md:flex-row justify-around gap-8">
         <div>
-          <img src="/logo/barta.png" alt="BARTA Logo" className="h-16 w-auto mb-4" />
+          <img src="/logo/barta.png" alt="BARTA Research Lab logo" loading="lazy" className="h-16 w-auto mb-4" />
           <h3 className="text-lg font-semibold mb-4 text-cream-primary opacity-80">About Us</h3>
           <p className="max-w-md opacity-80 mt-4">
             Our research lab focuses on developing innovative solutions 

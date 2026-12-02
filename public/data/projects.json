@@ -6,14 +6,14 @@
         "status": "ongoing",
         "type": "open source",
         "github": "https://github.com/SiamRahman29/IMLI-Project",
-        "image": "/assets/projects/trending_words.png"
+        "image": "/assets/projects/trending_words.webp"
     },
     {
         "title": "AI-Driven Insights for Alzheimer's and Dementia",
         "description": "The research aims to explore the potential of utilizing community-driven data from the Alzheimer’s and Dementia subreddits to develop an AI-powered tool that could assist in diagnosing and managing Alzheimer’s disease. The project involves scraping extensive data from these subreddits, which includes user-generated content about symptoms, treatment experiences, and caregiving advice. This data will be used to pre-train a language model, enabling the development of a tool that can provide preliminary insights and suggestions to patients. The goal is to compare the AI-generated responses with real-life medical advice to assess the tool's effectiveness and explore its potential in supporting patients and caregivers in real-world scenarios.",
         "owner": "Tumpa",
         "status": "ongoing",
-        "image": "/assets/projects/bdml.jpeg"
+        "image": "/assets/projects/bdml.webp"
     },
     
     {
@@ -24,14 +24,14 @@
         "type": "",
         "github": "",
         "host": "",
-        "image": "/assets/projects/chakma-mlm.png"
+        "image": "/assets/projects/chakma-mlm.webp"
     },
     {
         "title": "Representation Discrimination",
         "description": "Media portrayal shapes public perception. If a demographic is mostly shown in crime reports, people may associate them with crime. Our study on indigenous communities in Bangladesh reveals a bias: news highlights crime and culture but neglects critical issues like health, economy, and education. This selective coverage keeps their struggles invisible to the broader population.",
         "owner": "Abhjit",
         "status": "ongoing",
-        "image": "/assets/projects/rep-desc.png"
+        "image": "/assets/projects/rep-desc.webp"
     },
     
     {
@@ -42,7 +42,7 @@
         "type": "",
         "github": "",
         "host": "",
-        "image": "/assets/projects/BKMS.png"
+        "image": "/assets/projects/BKMS.webp"
     },
     
     {
@@ -64,6 +64,6 @@
         "type": "web app",
         "github": "",
         "host": "",
-        "image": "/assets/projects/BKMS.png"
+        "image": "/assets/projects/BKMS.webp"
     }
 ]
